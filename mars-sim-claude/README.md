@@ -7,8 +7,10 @@ An AI commands a crewed ship from Earth to Mars: 259 days on a fixed minimum-ene
 played as 37 weekly turns. Each week it gets a status report and answers with its decisions
 and one sentence explaining why. Nobody helps it during a run.
 
-The AI in the video is **Claude Sonnet**, called through the Claude Code command line
-(model alias `sonnet`, December 2026).
+The AI in the video is **Claude Sonnet 5.5** (`claude-sonnet-5-5`), called through the
+Claude Code command line with the model alias `sonnet`. The runs were made on December 10 and 11, 2026.
+The logs record the alias, not the full model ID; on December 12 the same Claude Code install
+confirmed that `sonnet` resolves to `claude-sonnet-5-5`.
 
 ## Results
 
