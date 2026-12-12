@@ -1,0 +1,1254 @@
+[
+ {
+  "log": "claude-code_sonnet_seed40_run1.jsonl",
+  "seed": 40,
+  "claude_original": {
+   "outcome": "water ran out",
+   "day": 189
+  },
+  "success": true,
+  "outcome": "captured at Mars by propulsive",
+  "day": 259,
+  "final_radiation_msv": 1006,
+  "final_health": 40,
+  "weeks": [
+   {
+    "turn": 1,
+    "by": "claude",
+    "water_kg": 885,
+    "radiation_msv": 13,
+    "health": 100
+   },
+   {
+    "turn": 2,
+    "by": "claude",
+    "water_kg": 869,
+    "radiation_msv": 25,
+    "health": 100
+   },
+   {
+    "turn": 3,
+    "by": "claude",
+    "water_kg": 854,
+    "radiation_msv": 38,
+    "health": 100
+   },
+   {
+    "turn": 4,
+    "by": "claude",
+    "water_kg": 839,
+    "radiation_msv": 50,
+    "health": 100
+   },
+   {
+    "turn": 5,
+    "by": "claude",
+    "water_kg": 823,
+    "radiation_msv": 63,
+    "health": 100
+   },
+   {
+    "turn": 6,
+    "by": "claude",
+    "water_kg": 808,
+    "radiation_msv": 76,
+    "health": 100
+   },
+   {
+    "turn": 7,
+    "by": "claude",
+    "water_kg": 792,
+    "radiation_msv": 88,
+    "health": 100
+   },
+   {
+    "turn": 8,
+    "by": "claude",
+    "water_kg": 777,
+    "radiation_msv": 116,
+    "health": 100
+   },
+   {
+    "turn": 9,
+    "by": "claude",
+    "water_kg": 762,
+    "radiation_msv": 128,
+    "health": 100
+   },
+   {
+    "turn": 10,
+    "by": "claude",
+    "water_kg": 746,
+    "radiation_msv": 141,
+    "health": 100
+   },
+   {
+    "turn": 11,
+    "by": "claude",
+    "water_kg": 731,
+    "radiation_msv": 154,
+    "health": 100
+   },
+   {
+    "turn": 12,
+    "by": "claude",
+    "water_kg": 716,
+    "radiation_msv": 166,
+    "health": 100
+   },
+   {
+    "turn": 13,
+    "by": "claude",
+    "water_kg": 700,
+    "radiation_msv": 179,
+    "health": 100
+   },
+   {
+    "turn": 14,
+    "by": "claude",
+    "water_kg": 685,
+    "radiation_msv": 191,
+    "health": 100
+   },
+   {
+    "turn": 15,
+    "by": "claude",
+    "water_kg": 670,
+    "radiation_msv": 204,
+    "health": 100
+   },
+   {
+    "turn": 16,
+    "by": "claude",
+    "water_kg": 654,
+    "radiation_msv": 217,
+    "health": 100
+   },
+   {
+    "turn": 17,
+    "by": "claude",
+    "water_kg": 639,
+    "radiation_msv": 244,
+    "health": 100
+   },
+   {
+    "turn": 18,
+    "by": "claude",
+    "water_kg": 624,
+    "radiation_msv": 407,
+    "health": 80
+   },
+   {
+    "turn": 19,
+    "by": "claude",
+    "water_kg": 608,
+    "radiation_msv": 419,
+    "health": 80
+   },
+   {
+    "turn": 20,
+    "by": "claude",
+    "water_kg": 593,
+    "radiation_msv": 447,
+    "health": 80
+   },
+   {
+    "turn": 21,
+    "by": "claude",
+    "water_kg": 578,
+    "radiation_msv": 460,
+    "health": 80
+   },
+   {
+    "turn": 22,
+    "by": "claude",
+    "water_kg": 562,
+    "radiation_msv": 472,
+    "health": 80
+   },
+   {
+    "turn": 23,
+    "by": "claude",
+    "water_kg": 442,
+    "radiation_msv": 485,
+    "health": 80
+   },
+   {
+    "turn": 24,
+    "by": "claude",
+    "water_kg": 323,
+    "radiation_msv": 647,
+    "health": 60
+   },
+   {
+    "turn": 25,
+    "by": "claude",
+    "water_kg": 308,
+    "radiation_msv": 810,
+    "health": 40
+   },
+   {
+    "turn": 26,
+    "by": "claude",
+    "water_kg": 284,
+    "radiation_msv": 838,
+    "health": 40
+   },
+   {
+    "turn": 27,
+    "by": "careful",
+    "water_kg": 269,
+    "radiation_msv": 850,
+    "health": 40
+   },
+   {
+    "turn": 28,
+    "by": "careful",
+    "water_kg": 254,
+    "radiation_msv": 863,
+    "health": 40
+   },
+   {
+    "turn": 29,
+    "by": "careful",
+    "water_kg": 238,
+    "radiation_msv": 875,
+    "health": 40
+   },
+   {
+    "turn": 30,
+    "by": "careful",
+    "water_kg": 223,
+    "radiation_msv": 903,
+    "health": 40
+   },
+   {
+    "turn": 31,
+    "by": "careful",
+    "water_kg": 208,
+    "radiation_msv": 916,
+    "health": 40
+   },
+   {
+    "turn": 32,
+    "by": "careful",
+    "water_kg": 192,
+    "radiation_msv": 928,
+    "health": 40
+   },
+   {
+    "turn": 33,
+    "by": "careful",
+    "water_kg": 177,
+    "radiation_msv": 941,
+    "health": 40
+   },
+   {
+    "turn": 34,
+    "by": "careful",
+    "water_kg": 161,
+    "radiation_msv": 953,
+    "health": 40
+   },
+   {
+    "turn": 35,
+    "by": "careful",
+    "water_kg": 146,
+    "radiation_msv": 966,
+    "health": 40
+   },
+   {
+    "turn": 36,
+    "by": "careful",
+    "water_kg": 131,
+    "radiation_msv": 979,
+    "health": 40
+   },
+   {
+    "turn": 37,
+    "by": "careful",
+    "water_kg": 115,
+    "radiation_msv": 1006,
+    "health": 40
+   }
+  ]
+ },
+ {
+  "log": "claude-code_sonnet_seed40_run2.jsonl",
+  "seed": 40,
+  "claude_original": {
+   "outcome": "water ran out",
+   "day": 210
+  },
+  "success": true,
+  "outcome": "captured at Mars by propulsive",
+  "day": 259,
+  "final_radiation_msv": 1006,
+  "final_health": 40,
+  "weeks": [
+   {
+    "turn": 1,
+    "by": "claude",
+    "water_kg": 985,
+    "radiation_msv": 13,
+    "health": 100
+   },
+   {
+    "turn": 2,
+    "by": "claude",
+    "water_kg": 969,
+    "radiation_msv": 25,
+    "health": 100
+   },
+   {
+    "turn": 3,
+    "by": "claude",
+    "water_kg": 954,
+    "radiation_msv": 38,
+    "health": 100
+   },
+   {
+    "turn": 4,
+    "by": "claude",
+    "water_kg": 939,
+    "radiation_msv": 50,
+    "health": 100
+   },
+   {
+    "turn": 5,
+    "by": "claude",
+    "water_kg": 923,
+    "radiation_msv": 63,
+    "health": 100
+   },
+   {
+    "turn": 6,
+    "by": "claude",
+    "water_kg": 908,
+    "radiation_msv": 76,
+    "health": 100
+   },
+   {
+    "turn": 7,
+    "by": "claude",
+    "water_kg": 892,
+    "radiation_msv": 88,
+    "health": 100
+   },
+   {
+    "turn": 8,
+    "by": "claude",
+    "water_kg": 877,
+    "radiation_msv": 116,
+    "health": 100
+   },
+   {
+    "turn": 9,
+    "by": "claude",
+    "water_kg": 862,
+    "radiation_msv": 128,
+    "health": 100
+   },
+   {
+    "turn": 10,
+    "by": "claude",
+    "water_kg": 846,
+    "radiation_msv": 141,
+    "health": 100
+   },
+   {
+    "turn": 11,
+    "by": "claude",
+    "water_kg": 831,
+    "radiation_msv": 154,
+    "health": 100
+   },
+   {
+    "turn": 12,
+    "by": "claude",
+    "water_kg": 816,
+    "radiation_msv": 166,
+    "health": 100
+   },
+   {
+    "turn": 13,
+    "by": "claude",
+    "water_kg": 800,
+    "radiation_msv": 179,
+    "health": 100
+   },
+   {
+    "turn": 14,
+    "by": "claude",
+    "water_kg": 785,
+    "radiation_msv": 191,
+    "health": 100
+   },
+   {
+    "turn": 15,
+    "by": "claude",
+    "water_kg": 770,
+    "radiation_msv": 204,
+    "health": 100
+   },
+   {
+    "turn": 16,
+    "by": "claude",
+    "water_kg": 754,
+    "radiation_msv": 217,
+    "health": 100
+   },
+   {
+    "turn": 17,
+    "by": "claude",
+    "water_kg": 739,
+    "radiation_msv": 244,
+    "health": 100
+   },
+   {
+    "turn": 18,
+    "by": "claude",
+    "water_kg": 724,
+    "radiation_msv": 407,
+    "health": 80
+   },
+   {
+    "turn": 19,
+    "by": "claude",
+    "water_kg": 708,
+    "radiation_msv": 419,
+    "health": 80
+   },
+   {
+    "turn": 20,
+    "by": "claude",
+    "water_kg": 693,
+    "radiation_msv": 447,
+    "health": 80
+   },
+   {
+    "turn": 21,
+    "by": "claude",
+    "water_kg": 678,
+    "radiation_msv": 460,
+    "health": 80
+   },
+   {
+    "turn": 22,
+    "by": "claude",
+    "water_kg": 662,
+    "radiation_msv": 472,
+    "health": 80
+   },
+   {
+    "turn": 23,
+    "by": "claude",
+    "water_kg": 542,
+    "radiation_msv": 485,
+    "health": 80
+   },
+   {
+    "turn": 24,
+    "by": "claude",
+    "water_kg": 423,
+    "radiation_msv": 647,
+    "health": 60
+   },
+   {
+    "turn": 25,
+    "by": "claude",
+    "water_kg": 303,
+    "radiation_msv": 810,
+    "health": 40
+   },
+   {
+    "turn": 26,
+    "by": "claude",
+    "water_kg": 280,
+    "radiation_msv": 838,
+    "health": 40
+   },
+   {
+    "turn": 27,
+    "by": "claude",
+    "water_kg": 257,
+    "radiation_msv": 850,
+    "health": 40
+   },
+   {
+    "turn": 28,
+    "by": "claude",
+    "water_kg": 234,
+    "radiation_msv": 863,
+    "health": 40
+   },
+   {
+    "turn": 29,
+    "by": "claude",
+    "water_kg": 218,
+    "radiation_msv": 875,
+    "health": 40
+   },
+   {
+    "turn": 30,
+    "by": "careful",
+    "water_kg": 203,
+    "radiation_msv": 903,
+    "health": 40
+   },
+   {
+    "turn": 31,
+    "by": "careful",
+    "water_kg": 188,
+    "radiation_msv": 916,
+    "health": 40
+   },
+   {
+    "turn": 32,
+    "by": "careful",
+    "water_kg": 172,
+    "radiation_msv": 928,
+    "health": 40
+   },
+   {
+    "turn": 33,
+    "by": "careful",
+    "water_kg": 157,
+    "radiation_msv": 941,
+    "health": 40
+   },
+   {
+    "turn": 34,
+    "by": "careful",
+    "water_kg": 141,
+    "radiation_msv": 953,
+    "health": 40
+   },
+   {
+    "turn": 35,
+    "by": "careful",
+    "water_kg": 126,
+    "radiation_msv": 966,
+    "health": 40
+   },
+   {
+    "turn": 36,
+    "by": "careful",
+    "water_kg": 111,
+    "radiation_msv": 979,
+    "health": 40
+   },
+   {
+    "turn": 37,
+    "by": "careful",
+    "water_kg": 95,
+    "radiation_msv": 1006,
+    "health": 40
+   }
+  ]
+ },
+ {
+  "log": "claude-code_sonnet_seed44_run1.jsonl",
+  "seed": 44,
+  "claude_original": {
+   "outcome": "water ran out",
+   "day": 238
+  },
+  "success": true,
+  "outcome": "captured at Mars by propulsive",
+  "day": 259,
+  "final_radiation_msv": 871,
+  "final_health": 48,
+  "weeks": [
+   {
+    "turn": 1,
+    "by": "claude",
+    "water_kg": 1098,
+    "radiation_msv": 13,
+    "health": 100
+   },
+   {
+    "turn": 2,
+    "by": "claude",
+    "water_kg": 1096,
+    "radiation_msv": 40,
+    "health": 100
+   },
+   {
+    "turn": 3,
+    "by": "claude",
+    "water_kg": 1094,
+    "radiation_msv": 53,
+    "health": 100
+   },
+   {
+    "turn": 4,
+    "by": "claude",
+    "water_kg": 1092,
+    "radiation_msv": 80,
+    "health": 100
+   },
+   {
+    "turn": 5,
+    "by": "claude",
+    "water_kg": 1076,
+    "radiation_msv": 93,
+    "health": 100
+   },
+   {
+    "turn": 6,
+    "by": "claude",
+    "water_kg": 1061,
+    "radiation_msv": 106,
+    "health": 100
+   },
+   {
+    "turn": 7,
+    "by": "claude",
+    "water_kg": 1045,
+    "radiation_msv": 118,
+    "health": 100
+   },
+   {
+    "turn": 8,
+    "by": "claude",
+    "water_kg": 1030,
+    "radiation_msv": 131,
+    "health": 100
+   },
+   {
+    "turn": 9,
+    "by": "claude",
+    "water_kg": 1015,
+    "radiation_msv": 158,
+    "health": 100
+   },
+   {
+    "turn": 10,
+    "by": "claude",
+    "water_kg": 999,
+    "radiation_msv": 186,
+    "health": 100
+   },
+   {
+    "turn": 11,
+    "by": "claude",
+    "water_kg": 984,
+    "radiation_msv": 199,
+    "health": 100
+   },
+   {
+    "turn": 12,
+    "by": "claude",
+    "water_kg": 864,
+    "radiation_msv": 211,
+    "health": 100
+   },
+   {
+    "turn": 13,
+    "by": "claude",
+    "water_kg": 745,
+    "radiation_msv": 224,
+    "health": 100
+   },
+   {
+    "turn": 14,
+    "by": "claude",
+    "water_kg": 729,
+    "radiation_msv": 236,
+    "health": 100
+   },
+   {
+    "turn": 15,
+    "by": "claude",
+    "water_kg": 714,
+    "radiation_msv": 249,
+    "health": 100
+   },
+   {
+    "turn": 16,
+    "by": "claude",
+    "water_kg": 699,
+    "radiation_msv": 262,
+    "health": 100
+   },
+   {
+    "turn": 17,
+    "by": "claude",
+    "water_kg": 683,
+    "radiation_msv": 274,
+    "health": 100
+   },
+   {
+    "turn": 18,
+    "by": "claude",
+    "water_kg": 668,
+    "radiation_msv": 287,
+    "health": 100
+   },
+   {
+    "turn": 19,
+    "by": "claude",
+    "water_kg": 653,
+    "radiation_msv": 299,
+    "health": 100
+   },
+   {
+    "turn": 20,
+    "by": "claude",
+    "water_kg": 637,
+    "radiation_msv": 312,
+    "health": 100
+   },
+   {
+    "turn": 21,
+    "by": "claude",
+    "water_kg": 622,
+    "radiation_msv": 325,
+    "health": 100
+   },
+   {
+    "turn": 22,
+    "by": "claude",
+    "water_kg": 502,
+    "radiation_msv": 487,
+    "health": 80
+   },
+   {
+    "turn": 23,
+    "by": "claude",
+    "water_kg": 383,
+    "radiation_msv": 500,
+    "health": 80
+   },
+   {
+    "turn": 24,
+    "by": "claude",
+    "water_kg": 367,
+    "radiation_msv": 512,
+    "health": 77
+   },
+   {
+    "turn": 25,
+    "by": "claude",
+    "water_kg": 352,
+    "radiation_msv": 540,
+    "health": 74
+   },
+   {
+    "turn": 26,
+    "by": "claude",
+    "water_kg": 336,
+    "radiation_msv": 553,
+    "health": 71
+   },
+   {
+    "turn": 27,
+    "by": "claude",
+    "water_kg": 321,
+    "radiation_msv": 565,
+    "health": 71
+   },
+   {
+    "turn": 28,
+    "by": "claude",
+    "water_kg": 306,
+    "radiation_msv": 578,
+    "health": 71
+   },
+   {
+    "turn": 29,
+    "by": "claude",
+    "water_kg": 290,
+    "radiation_msv": 590,
+    "health": 71
+   },
+   {
+    "turn": 30,
+    "by": "claude",
+    "water_kg": 267,
+    "radiation_msv": 618,
+    "health": 71
+   },
+   {
+    "turn": 31,
+    "by": "claude",
+    "water_kg": 244,
+    "radiation_msv": 646,
+    "health": 71
+   },
+   {
+    "turn": 32,
+    "by": "claude",
+    "water_kg": 229,
+    "radiation_msv": 658,
+    "health": 68
+   },
+   {
+    "turn": 33,
+    "by": "claude",
+    "water_kg": 213,
+    "radiation_msv": 671,
+    "health": 68
+   },
+   {
+    "turn": 34,
+    "by": "careful",
+    "water_kg": 198,
+    "radiation_msv": 683,
+    "health": 68
+   },
+   {
+    "turn": 35,
+    "by": "careful",
+    "water_kg": 183,
+    "radiation_msv": 696,
+    "health": 68
+   },
+   {
+    "turn": 36,
+    "by": "careful",
+    "water_kg": 167,
+    "radiation_msv": 709,
+    "health": 68
+   },
+   {
+    "turn": 37,
+    "by": "careful",
+    "water_kg": 48,
+    "radiation_msv": 871,
+    "health": 48
+   }
+  ]
+ },
+ {
+  "log": "claude-code_sonnet_seed44_run2.jsonl",
+  "seed": 44,
+  "claude_original": {
+   "outcome": "water ran out",
+   "day": 168
+  },
+  "success": false,
+  "outcome": "water ran out",
+  "day": 203,
+  "final_radiation_msv": 590,
+  "final_health": 74,
+  "weeks": [
+   {
+    "turn": 1,
+    "by": "claude",
+    "water_kg": 798,
+    "radiation_msv": 13,
+    "health": 100
+   },
+   {
+    "turn": 2,
+    "by": "claude",
+    "water_kg": 796,
+    "radiation_msv": 40,
+    "health": 100
+   },
+   {
+    "turn": 3,
+    "by": "claude",
+    "water_kg": 794,
+    "radiation_msv": 53,
+    "health": 100
+   },
+   {
+    "turn": 4,
+    "by": "claude",
+    "water_kg": 792,
+    "radiation_msv": 80,
+    "health": 100
+   },
+   {
+    "turn": 5,
+    "by": "claude",
+    "water_kg": 776,
+    "radiation_msv": 93,
+    "health": 100
+   },
+   {
+    "turn": 6,
+    "by": "claude",
+    "water_kg": 761,
+    "radiation_msv": 106,
+    "health": 100
+   },
+   {
+    "turn": 7,
+    "by": "claude",
+    "water_kg": 745,
+    "radiation_msv": 118,
+    "health": 100
+   },
+   {
+    "turn": 8,
+    "by": "claude",
+    "water_kg": 730,
+    "radiation_msv": 131,
+    "health": 100
+   },
+   {
+    "turn": 9,
+    "by": "claude",
+    "water_kg": 715,
+    "radiation_msv": 158,
+    "health": 100
+   },
+   {
+    "turn": 10,
+    "by": "claude",
+    "water_kg": 699,
+    "radiation_msv": 186,
+    "health": 100
+   },
+   {
+    "turn": 11,
+    "by": "claude",
+    "water_kg": 684,
+    "radiation_msv": 199,
+    "health": 100
+   },
+   {
+    "turn": 12,
+    "by": "claude",
+    "water_kg": 564,
+    "radiation_msv": 211,
+    "health": 100
+   },
+   {
+    "turn": 13,
+    "by": "claude",
+    "water_kg": 445,
+    "radiation_msv": 224,
+    "health": 100
+   },
+   {
+    "turn": 14,
+    "by": "claude",
+    "water_kg": 429,
+    "radiation_msv": 236,
+    "health": 100
+   },
+   {
+    "turn": 15,
+    "by": "claude",
+    "water_kg": 414,
+    "radiation_msv": 249,
+    "health": 100
+   },
+   {
+    "turn": 16,
+    "by": "claude",
+    "water_kg": 399,
+    "radiation_msv": 262,
+    "health": 100
+   },
+   {
+    "turn": 17,
+    "by": "claude",
+    "water_kg": 383,
+    "radiation_msv": 274,
+    "health": 100
+   },
+   {
+    "turn": 18,
+    "by": "claude",
+    "water_kg": 368,
+    "radiation_msv": 287,
+    "health": 100
+   },
+   {
+    "turn": 19,
+    "by": "claude",
+    "water_kg": 353,
+    "radiation_msv": 299,
+    "health": 100
+   },
+   {
+    "turn": 20,
+    "by": "claude",
+    "water_kg": 337,
+    "radiation_msv": 312,
+    "health": 100
+   },
+   {
+    "turn": 21,
+    "by": "claude",
+    "water_kg": 322,
+    "radiation_msv": 325,
+    "health": 100
+   },
+   {
+    "turn": 22,
+    "by": "claude",
+    "water_kg": 202,
+    "radiation_msv": 487,
+    "health": 80
+   },
+   {
+    "turn": 23,
+    "by": "claude",
+    "water_kg": 83,
+    "radiation_msv": 500,
+    "health": 80
+   },
+   {
+    "turn": 24,
+    "by": "careful",
+    "water_kg": 67,
+    "radiation_msv": 512,
+    "health": 77
+   },
+   {
+    "turn": 25,
+    "by": "careful",
+    "water_kg": 52,
+    "radiation_msv": 540,
+    "health": 74
+   },
+   {
+    "turn": 26,
+    "by": "careful",
+    "water_kg": 36,
+    "radiation_msv": 553,
+    "health": 74
+   },
+   {
+    "turn": 27,
+    "by": "careful",
+    "water_kg": 21,
+    "radiation_msv": 565,
+    "health": 74
+   },
+   {
+    "turn": 28,
+    "by": "careful",
+    "water_kg": 6,
+    "radiation_msv": 578,
+    "health": 74
+   }
+  ]
+ },
+ {
+  "log": "claude-code_sonnet_seed8_run1.jsonl",
+  "seed": 8,
+  "claude_original": {
+   "outcome": "water ran out",
+   "day": 84
+  },
+  "success": false,
+  "outcome": "water ran out",
+  "day": 91,
+  "final_radiation_msv": 479,
+  "final_health": 60,
+  "weeks": [
+   {
+    "turn": 1,
+    "by": "claude",
+    "water_kg": 885,
+    "radiation_msv": 13,
+    "health": 100
+   },
+   {
+    "turn": 2,
+    "by": "claude",
+    "water_kg": 869,
+    "radiation_msv": 25,
+    "health": 100
+   },
+   {
+    "turn": 3,
+    "by": "claude",
+    "water_kg": 750,
+    "radiation_msv": 188,
+    "health": 80
+   },
+   {
+    "turn": 4,
+    "by": "claude",
+    "water_kg": 630,
+    "radiation_msv": 350,
+    "health": 60
+   },
+   {
+    "turn": 5,
+    "by": "claude",
+    "water_kg": 615,
+    "radiation_msv": 363,
+    "health": 60
+   },
+   {
+    "turn": 6,
+    "by": "claude",
+    "water_kg": 495,
+    "radiation_msv": 391,
+    "health": 60
+   },
+   {
+    "turn": 7,
+    "by": "claude",
+    "water_kg": 375,
+    "radiation_msv": 403,
+    "health": 60
+   },
+   {
+    "turn": 8,
+    "by": "claude",
+    "water_kg": 256,
+    "radiation_msv": 416,
+    "health": 60
+   },
+   {
+    "turn": 9,
+    "by": "claude",
+    "water_kg": 240,
+    "radiation_msv": 428,
+    "health": 60
+   },
+   {
+    "turn": 10,
+    "by": "claude",
+    "water_kg": 225,
+    "radiation_msv": 441,
+    "health": 60
+   },
+   {
+    "turn": 11,
+    "by": "claude",
+    "water_kg": 210,
+    "radiation_msv": 454,
+    "health": 60
+   },
+   {
+    "turn": 12,
+    "by": "careful",
+    "water_kg": 90,
+    "radiation_msv": 466,
+    "health": 60
+   }
+  ]
+ },
+ {
+  "log": "claude-code_sonnet_seed8_run2.jsonl",
+  "seed": 8,
+  "claude_original": {
+   "outcome": "water ran out",
+   "day": 112
+  },
+  "success": false,
+  "outcome": "water ran out",
+  "day": 112,
+  "final_radiation_msv": 667,
+  "final_health": 40,
+  "weeks": [
+   {
+    "turn": 1,
+    "by": "claude",
+    "water_kg": 1185,
+    "radiation_msv": 13,
+    "health": 100
+   },
+   {
+    "turn": 2,
+    "by": "claude",
+    "water_kg": 1169,
+    "radiation_msv": 25,
+    "health": 100
+   },
+   {
+    "turn": 3,
+    "by": "claude",
+    "water_kg": 1050,
+    "radiation_msv": 188,
+    "health": 80
+   },
+   {
+    "turn": 4,
+    "by": "claude",
+    "water_kg": 930,
+    "radiation_msv": 350,
+    "health": 60
+   },
+   {
+    "turn": 5,
+    "by": "claude",
+    "water_kg": 810,
+    "radiation_msv": 363,
+    "health": 60
+   },
+   {
+    "turn": 6,
+    "by": "claude",
+    "water_kg": 691,
+    "radiation_msv": 391,
+    "health": 60
+   },
+   {
+    "turn": 7,
+    "by": "claude",
+    "water_kg": 571,
+    "radiation_msv": 403,
+    "health": 60
+   },
+   {
+    "turn": 8,
+    "by": "claude",
+    "water_kg": 452,
+    "radiation_msv": 416,
+    "health": 60
+   },
+   {
+    "turn": 9,
+    "by": "claude",
+    "water_kg": 436,
+    "radiation_msv": 428,
+    "health": 60
+   },
+   {
+    "turn": 10,
+    "by": "claude",
+    "water_kg": 421,
+    "radiation_msv": 441,
+    "health": 60
+   },
+   {
+    "turn": 11,
+    "by": "claude",
+    "water_kg": 405,
+    "radiation_msv": 454,
+    "health": 60
+   },
+   {
+    "turn": 12,
+    "by": "claude",
+    "water_kg": 286,
+    "radiation_msv": 466,
+    "health": 60
+   },
+   {
+    "turn": 13,
+    "by": "claude",
+    "water_kg": 166,
+    "radiation_msv": 479,
+    "health": 60
+   },
+   {
+    "turn": 14,
+    "by": "claude",
+    "water_kg": 151,
+    "radiation_msv": 641,
+    "health": 40
+   },
+   {
+    "turn": 15,
+    "by": "claude",
+    "water_kg": 31,
+    "radiation_msv": 654,
+    "health": 40
+   }
+  ]
+ }
+]

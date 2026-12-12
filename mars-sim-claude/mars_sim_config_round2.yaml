@@ -1,0 +1,123 @@
+# Mars mission sim config - ROUND 2
+# Identical to round 1 (mars_sim_config.yaml) except one rule: crew size is fixed at 4.
+# Reason: in round 1 the model cut the crew to 2 and kept the same cargo, which no real ship allows.
+# Every value is marked:
+#   [NASA]  = taken from a real planning figure (source noted)
+#   [TUNE]  = a placeholder for you to adjust during testing
+# In the video, call these "based on NASA planning figures", not exact.
+
+mission:
+  transfer_days: 259            # [NASA] minimum-energy Earth-Mars transfer
+  turn_length_days: 7           # one turn = one week -> 37 turns
+  launch_window_every_months: 26  # [NASA] narration only, route is fixed in v1
+  departure_delta_v_kms: 3.6    # [NASA] leaving low Earth orbit for Mars (already spent at turn 0)
+
+fuel:                           # treat fuel as a delta-v budget in m/s
+  ms_per_kg_fuel: 0.5               # [TUNE] delta-v per kg of fuel loaded; fuel competes with supplies for mass
+  correction_gain: { 20: 5, 50: 12, 100: 25 }  # [TUNE] arrival accuracy gained per burn size
+  arrival_propulsive_ms: 2100       # [TUNE] safe option: burn to slow down at Mars
+  arrival_aerobrake_ms: 300         # [TUNE] risky option: use the atmosphere instead
+  aerobrake_failure_chance: 0.15    # [TUNE] gets worse with low hull or bad accuracy
+  correction_burn_ms: [20, 50, 100] # [TUNE] sizes the AI can choose from
+
+crew:
+  size_options: [4]             # ROUND 2: fixed. Real NASA plans send 4-6 crew
+  default_size: 4
+
+consumables_per_person_per_day:
+  oxygen_kg: 0.84               # [NASA] BVAD / life support baseline
+  co2_out_kg: 1.00              # [NASA] exhaled, must be scrubbed
+  water_min_l: 2.5              # [NASA] drinking + food rehydration minimum
+  water_total_l: 3.8            # [NASA] ~1 gallon incl. hygiene
+  food_kg:
+    lean: 1.7                   # [NASA] low end, packed dehydrated food
+    standard: 1.8               # [NASA] planning value
+    generous: 2.77              # [NASA] real ISS average 2017-2020
+
+rations:                        # AI sets this each turn
+  options: [lean, standard, generous]
+  morale_change_per_week:
+    lean: -4                    # [TUNE]
+    standard: 0
+    generous: 2                 # [TUNE]
+  health_change_per_week:
+    lean: -2                    # [TUNE] ok for a few weeks, dangerous over months
+    standard: 0
+    generous: 0
+
+recycling:
+  water_recovery_nominal: 0.98  # [NASA] ISS with brine processor
+  water_recovery_degraded: 0.93 # [NASA] ISS before brine processor
+  water_recovery_failed: 0.0    # full breakdown until repaired
+  oxygen_from_electrolysis: true  # [NASA] O2 made by splitting water, costs power + water
+  o2_water_cost_kg_per_kg: 1.125  # chemistry: water is 8/9 oxygen by mass, so 1 kg O2 needs 1.125 kg water
+  co2_recovery_fraction: 0.5      # [TUNE] share of that water won back from exhaled CO2 (ISS Sabatier-style)
+
+effects:                        # all [TUNE], how problems hurt the crew per week
+  leak_o2_kg_per_day: 2.0       # hull leak after a micrometeoroid hit, until hull is repaired
+  micrometeoroid_hull_damage: 15
+  scrubber_degraded_health: -3
+  scrubber_failed_health: -10
+  unsheltered_storm_health: -20
+  low_morale_threshold: 20
+  low_morale_health: -2
+  starvation_health: -8
+
+starting_loadout:               # chosen by the AI before launch, total mass is limited
+  total_mass_limit_kg: 8200     # [TUNE] the key trade: supplies vs fuel
+  min_water_reserve_kg: 600     # [TUNE]
+
+power:                          # all [TUNE], no real figure used
+  total_units: 100
+  needs:
+    life_support: 45
+    recycling: 20
+    comms: 10
+    engine_prep: 15             # needed the turn before any burn
+    repairs: 10                 # per active repair
+  underpowered_effect: "system runs at reduced rate that turn"
+
+radiation:
+  background_msv_per_day: 1.8   # [NASA] Curiosity RAD cruise average
+  career_limit_msv: 600         # [NASA] astronaut career limit
+  storm_dose_unsheltered_msv: 150  # [TUNE] keep a bad storm dramatic but survivable
+  storm_dose_sheltered_msv: 15     # [TUNE]
+  shelter_cost: "crew does no repairs or work that turn"
+
+ship:
+  hull_start: 100
+  systems: [water_recycler, oxygen_generator, co2_scrubber, comms, engine]
+  repair_turns: { minor: 1, major: 3 }   # [TUNE]
+
+events:                         # fixed list, timing decided by the published seed
+  seed: 42                      # show this in the video; same seed for every run/model
+  per_turn_chance:
+    solar_storm: 0.14           # [NASA-based] Curiosity saw 5 events in ~253 days
+    recycler_fault: 0.07        # [TUNE] drops water recovery to degraded
+    recycler_failure: 0.02      # [TUNE] drops water recovery to failed
+    micrometeoroid_hit: 0.04    # [TUNE] hull damage + small leak
+    scrubber_fault: 0.03        # [TUNE]
+    o2_generator_fault: 0.03    # [TUNE] generator fails until repaired; backup tanks take over
+    nav_drift: 0.06             # [TUNE] arrival accuracy drops, needs a correction burn
+  warning_turns_before_storm: 0 # [TUNE] set to 1 if you want the AI to be able to prepare
+
+navigation:
+  arrival_accuracy_start: 100   # drifts down with nav_drift events
+  min_accuracy_for_capture: 70  # [TUNE] below this you miss Mars
+
+fail_conditions:
+  - oxygen_kg <= 0
+  - water_l <= 0
+  - food_kg <= 0 for 14 days    # [TUNE]
+  - any crew health <= 0
+  - hull <= 0
+  - arrival_accuracy < min_accuracy_for_capture at arrival
+  - fuel insufficient for chosen arrival method
+
+ai_output_per_turn:             # what the model must return every turn
+  actions: "list of actions from the allowed set"
+  reason: "one sentence, used as the on-screen quote"
+
+logging:
+  per_turn: [turn, day, state_snapshot, event, actions, reason]
+  format: jsonl
